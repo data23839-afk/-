@@ -1,0 +1,7 @@
+mywebsite/
+│── index.html       (หน้า Home)
+│── about.html       (หน้า About)
+│── download.html    (หน้า Download)
+│── contact.html     (หน้า Contact)
+│── css/
+│    └── style.css   (ไฟล์ตกแต่ง)
